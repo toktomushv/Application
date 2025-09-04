@@ -1,0 +1,40 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/avo
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  profiles:
+    active: dev
+
+app:
+  jwt:
+    secret: vA+nMDAV3qyuqpVAnyeQ2gYZbBbvzR4/6ipKoqwEW/4=
+    expiration: 3600000
+  gmail:
+    host: smtp.gmail.com
+    port: 587
+    username: toktomushovalmaz7@gmail.com
+    password: zelibob777
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+  app:
+    sms:
+      provider: nikita
+      nikita:
+        login: "tynchb"
+        password: "HuM0Wbxi"
+        sender: "NIKITA"
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
