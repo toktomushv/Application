@@ -27,8 +27,8 @@ app:
     sms:
       provider: nikita
       nikita:
-        login: "tynchb"
-        password: "HuM0Wbxi"
+        login: "tynyfchlpygfyfb"
+        password: "HuM0Wbxuguhhgui"
         sender: "NIKITA"
   jpa:
     hibernate:
